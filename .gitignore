@@ -1,0 +1,31 @@
+# Secrets
+*.key
+*.pem
+*.env
+rndc.key
+sasl_passwd
+.my.cnf
+id_rsa
+id_ed25519
+
+# Logs and temporary files
+*.log
+*.swp
+*.bak
+*~
+*.jnl
+
+# VM images and large files
+*.vdi
+*.vmdk
+*.ova
+*.iso
+
+# Raw database files (use mysqldump .sql instead)
+mysql/
+*.ibd
+*.frm
+
+# OS junk
+.DS_Store
+Thumbs.db
