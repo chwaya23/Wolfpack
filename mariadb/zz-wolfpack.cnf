@@ -1,0 +1,5 @@
+[mysqld]
+bind-address=0.0.0.0
+ssl-ca=/etc/pki/mariadb/ca.pem
+ssl-cert=/etc/pki/mariadb/server-cert.pem
+ssl-key=/etc/pki/mariadb/server-key.pem
